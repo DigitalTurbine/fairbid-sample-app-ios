@@ -191,7 +191,7 @@
 			);
 			name = "DT FairBid";
 			packageProductDependencies = (
-				ED23FCF9DBEF5C9413EBEDFE /* FairBidSDK */,
+				21227516583FCE93E609F409 /* FairBidSDK */,
 			);
 			productName = "Fyber FairBid";
 			productReference = 11F8A93F2247E91400A816F2 /* DT FairBid.app */;
@@ -246,7 +246,7 @@
 			);
 			mainGroup = 11F8A9362247E91400A816F2;
 			packageReferences = (
-				9662458957E91EF228F3EB2D /* XCRemoteSwiftPackageReference "FairBid-iOS-SPM" */,
+				7320DBD4340BEE0C08B0494E /* XCRemoteSwiftPackageReference "FairBid-iOS-SPM" */,
 			);
 			productRefGroup = 11F8A9402247E91400A816F2 /* Products */;
 			projectDirPath = "";
@@ -689,20 +689,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		9662458957E91EF228F3EB2D /* XCRemoteSwiftPackageReference "FairBid-iOS-SPM" */ = {
+		7320DBD4340BEE0C08B0494E /* XCRemoteSwiftPackageReference "FairBid-iOS-SPM" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/DigitalTurbine/FairBid-iOS-SPM";
 			requirement = {
 				kind = exactVersion;
-				version = 3.68.1;
+				version = 3.69.0;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		ED23FCF9DBEF5C9413EBEDFE /* FairBidSDK */ = {
+		21227516583FCE93E609F409 /* FairBidSDK */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 9662458957E91EF228F3EB2D /* XCRemoteSwiftPackageReference "FairBid-iOS-SPM" */;
+			package = 7320DBD4340BEE0C08B0494E /* XCRemoteSwiftPackageReference "FairBid-iOS-SPM" */;
 			productName = FairBidSDK;
 		};
 /* End XCSwiftPackageProductDependency section */
